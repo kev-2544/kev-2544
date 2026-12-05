@@ -1,120 +1,81 @@
+&#x20;\<div align="center">
+
 # Kevin Manoti
 
-### Backend & Full-Stack Software Engineer | Go Developer
+**Backend & Full-Stack Software Engineer building backend systems, payment infrastructure, APIs, and financial technology products.**
 
-Building backend systems, payment infrastructure, APIs, and full-stack applications.
+I work across backend engineering, APIs, data, frontend, and infrastructure, building software solutions that turn business requirements into reliable and maintainable systems.
 
-I am a software engineer focused on designing and building reliable backend services, scalable application architectures, and practical software solutions. My work spans Go, Python, TypeScript, PostgreSQL, API integrations, payment systems, and asynchronous processing.
 
-I enjoy solving complex engineering problems, designing maintainable systems, and turning business requirements into dependable software.
+\
 
----
 
-## ⚡ Engineering at a Glance
+\</div>
 
-- **Backend Engineering** — Go, Python, REST APIs, gRPC, service architecture, and business logic.
-- **Payment Infrastructure** — Transaction processing, payment integrations, financial workflows, and payment orchestration.
-- **Systems Engineering** — Concurrency, worker pools, background processing, retries, and system reliability.
-- **Full-Stack Development** — React, Next.js, TypeScript, and backend integrations.
-- **Data & Infrastructure** — PostgreSQL, Redis, Docker, and database-driven applications.
+## At A Glance
 
----
+\<table>   \<tr>     \<td>\<strong>Backend Engineer\</strong>\<br />I build backend services, APIs, business logic, and service architectures with a focus on maintainability and reliability.\</td>     \<td>\<strong>Go Developer\</strong>\<br />I build Go applications involving concurrency, gRPC services, background processing, and backend systems.\</td>   \</tr>   \<tr>     \<td>\<strong>Financial Systems Engineer\</strong>\<br />I work on payment workflows, transaction processing, payment integrations, and financial application logic.\</td>     \<td>\<strong>Full-Stack Developer\</strong>\<br />I work across frontend applications, backend services, databases, and third-party integrations.\</td>   \</tr> \</table>
 
-## 💼 Current Role
+## Now
 
-**Full Stack Developer — Payd**
+\<p>
+&#x20; \<img alt="Go" src="[https://img.shields.io/badge/Go-backend%20engineering-00ADD8?style=flat-square&logo=go&logoColor=white](https://img.shields.io/badge/Go-backend%20engineering-00ADD8?style=flat-square\&logo=go\&logoColor=white)" />
+&#x20; \<img alt="Fintech" src="[https://img.shields.io/badge/Fintech-payment%20systems-1f6feb?style=flat-square](https://img.shields.io/badge/Fintech-payment%20systems-1f6feb?style=flat-square)" />
+&#x20; \<img alt="Backend" src="[https://img.shields.io/badge/Backend-APIs%20and%20services-8957e5?style=flat-square](https://img.shields.io/badge/Backend-APIs%20and%20services-8957e5?style=flat-square)" />
+&#x20; \<img alt="Full Stack" src="[https://img.shields.io/badge/Full--Stack-application%20development-f78166?style=flat-square](https://img.shields.io/badge/Full--Stack-application%20development-f78166?style=flat-square)" />
+&#x20; \<img alt="Location" src="[https://img.shields.io/badge/Location-Nairobi%20UTC%2B3-238636?style=flat-square](https://img.shields.io/badge/Location-Nairobi%20UTC%2B3-238636?style=flat-square)" />
+\</p>
 
-Working on application development, backend services, API integrations, and software engineering solutions within financial technology.
+- Working as a Full Stack Developer at [Payd](https://payd.money), contributing to application development, backend services, and API integrations.
+- Building backend applications and services using Go, with a focus on clean architecture, concurrency, and reliable processing.
+- Working across payment workflows, transaction processing, database systems, and API integrations.
+- Developing software projects around background job processing, API monitoring, payment systems, and application infrastructure.
 
----
+## Selected Work
 
-## 🛠️ Technology Stack
+| Work                                                                               | What it represents                                                                                                                                          |
+| ---------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Payd](https://payd.money)                                                         | Professional work in financial technology, application development, backend services, and API integrations.                                                 |
+| [Go Payment Backend](https://github.com/kev-2544/go-payment-backend)               | Go backend system demonstrating payment transaction workflows, gRPC communication, PostgreSQL integration, and service-layer architecture.                  |
+| [Background Jobs Processor](https://github.com/kev-2544/background-jobs-processor) | Concurrent Go worker system featuring job tracking, buffered channels, timeouts, graceful shutdown, retries, exponential backoff, and dead-letter handling. |
+| [Concurrent URL Checker](https://github.com/kev-2544/concurrent-url-checker)       | Go project focused on concurrent execution and HTTP request handling.                                                                                       |
+| [API Monitoring Platform](https://github.com/Manoty/API-Monitoring-Platform.)      | Backend project focused on API monitoring and endpoint reliability.                                                                                         |
+| [Feature Flags API](https://github.com/Manoty/Feature-flags-api)                   | Backend API project exploring feature management and application configuration.                                                                             |
 
-### Languages
+## Technical Range
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+| Area                          | Tools and systems                                                                                                   |
+| ----------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| Backend and APIs              | Go, Python, FastAPI, Django, Node.js, REST APIs, gRPC, Protocol Buffers, authentication, webhooks, API integrations |
+| Product and frontend          | React, Next.js, TypeScript, JavaScript, application interfaces, dashboards, frontend-to-backend integration         |
+| Data and asynchronous systems | PostgreSQL, Redis, SQL, transactions, concurrency, goroutines, channels, worker pools, background jobs              |
+| Delivery and infrastructure   | Docker, Git, GitHub, database migrations, service configuration, environment management                             |
+| Product domains               | Fintech, payment processing, transaction workflows, API monitoring, feature management, application infrastructure  |
 
-### Backend & Frameworks
+## Public Activity
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=for-the-badge&logo=google&logoColor=white)
+\<div align="center">
+&#x20; \<img alt="Public GitHub activity" src="[https://github-readme-activity-graph.vercel.app/graph?username=kev-2544&theme=github-compact&hide_border=true&area=true&height=260&custom_title=Public%20GitHub%20Activity](https://github-readme-activity-graph.vercel.app/graph?username=kev-2544\&theme=github-compact\&hide_border=true\&area=true\&height=260\&custom_title=Public%20GitHub%20Activity)" />
+\</div>
 
-### Frontend
+## What's Here
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+This profile is a public snapshot of the engineering work I can share: backend applications, full-stack projects, technical implementations, and software systems.
 
-### Databases & Infrastructure
+My repositories cover payment processing, backend architecture, concurrency, API development, monitoring, and application infrastructure.
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+Some of my professional engineering work is maintained in private company repositories. The public projects here demonstrate the systems I build and the engineering approaches I apply.
 
----
+## Operating Philosophy
 
-## 🚀 Selected Engineering Projects
+I believe good software engineering goes beyond writing code. It involves understanding the business problem, designing the right system, managing state correctly, and building software that remains reliable as requirements evolve.
 
-### [Go Payment Backend](https://github.com/kev-2544/go-payment-backend)
+I approach backend systems with attention to clear boundaries, maintainable architecture, data integrity, and predictable failure handling.
 
-A Go-based payment backend demonstrating transaction workflows, service-layer architecture, gRPC communication, PostgreSQL integration, and payment processing logic.
+For financial systems, correctness matters. Transaction processing, integrations, and data consistency should be designed with reliability and visibility in mind.
 
-**Technologies:** Go · gRPC · PostgreSQL · Protocol Buffers
+My focus is on building practical software that solves real problems and delivers dependable outcomes.
 
-### [Background Jobs Processor](https://github.com/kev-2544/background-jobs-processor)
+## Connect
 
-A concurrent background job processing system featuring worker pools, buffered channels, job tracking, timeouts, graceful shutdown, retry mechanisms, exponential backoff, and dead-letter handling.
-
-**Technologies:** Go · Concurrency · Goroutines · Channels
-
-### [Concurrent URL Checker](https://github.com/kev-2544/concurrent-url-checker)
-
-A Go project focused on concurrent URL checking and HTTP request handling.
-
-**Technologies:** Go · Concurrency · HTTP
-
-### [API Monitoring Platform](https://github.com/Manoty/API-Monitoring-Platform.)
-
-An API monitoring project focused on tracking endpoint availability and monitoring API reliability.
-
-**Technologies:** Python · APIs · Backend Development
-
-### [Feature Flags API](https://github.com/Manoty/Feature-flags-api)
-
-A backend project exploring feature management through API-driven feature flag functionality.
-
-**Technologies:** Backend Development · REST APIs
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kev-2544&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kev-2544&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=kev-2544&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 🧠 Engineering Interests
-
-Backend Architecture · Payment Infrastructure · Distributed Systems · API Design · Database Engineering · Concurrent Systems · Financial Technology
-
----
-
-## 🤝 Connect
-
-- **GitHub:** [kev-2544](https://github.com/kev-2544)
-- **Previous GitHub:** [Manoty](https://github.com/Manoty)
-- **Email:** [manotikevin815@gmail.com](mailto:manotikevin815@gmail.com)
-
-*Building reliable systems. Solving meaningful problems. Engineering with purpose.*
+[GitHub](https://github.com/kev-2544) · [Previous GitHub](https://github.com/Manoty) · [Email](mailto\:manotikevin815@gmail.com)
